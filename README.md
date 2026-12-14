@@ -74,9 +74,9 @@ duanshipin-quchong/
 
 ## 相关链接
 
-- 🌐 **灵剪·去重侠产品落地页**：[https://qcxplus.xscrm.vip/index.html](https://qcxplus.xscrm.vip/index.html)
-- 📘 **灵剪·去重侠使用教程**：[https://qcxplus.xscrm.vip/jiaocheng.html](https://qcxplus.xscrm.vip/jiaocheng.html)
-- 💻 **灵剪·去重侠开源仓库**：[https://gitee.com/tiantian81166/lingjian-quchongxia](https://gitee.com/tiantian81166/lingjian-quchongxia)
+- 🌐 **帧码宝产品汇总页**：[https://zy.xscrm.vip/p/zhenmabao](https://zy.xscrm.vip/p/zhenmabao)
+- 📘 **使用教程**：[https://zy.xscrm.vip/docs](https://zy.xscrm.vip/docs)
+- 💻 **帧码宝仓库**：[https://gitee.com/tiantian81166/zhenmabao](https://gitee.com/tiantian81166/zhenmabao)
 
 ## 联系方式
 
